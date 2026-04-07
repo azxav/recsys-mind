@@ -1,0 +1,12 @@
+<clickhouse>
+  <users>
+    <default>
+      <!-- Allow host applications (API/consumer) to connect to HTTP 8123 -->
+      <networks>
+        <ip>::/0</ip>
+      </networks>
+      <profile>default</profile>
+      <quota>default</quota>
+    </default>
+  </users>
+</clickhouse>
